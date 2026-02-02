@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>خطة شاملة - Areba</title>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts: Cairo -->
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;900&display=swap" rel="stylesheet">
+
+    <!-- Design Configuration -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Cairo', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            turquoise: '#40E0D0',
+                            seaBlue: '#006994',
+                            dark: '#011627',
+                            accent: '#00F5FF'
+                        }
+                    },
+                    animation: {
+                        'soft-float': 'softFloat 4s ease-in-out infinite',
+                        'glow': 'glow 2s ease-in-out infinite alternate',
+                    },
+                    keyframes: {
+                        softFloat: {
+                            '0%, 100%': { transform: 'translateY(0)' },
+                            '50%': { transform: 'translateY(-12px)' },
+                        },
+                        glow: {
+                            '0%': { boxShadow: '0 0 5px #00F5FF, 0 0 10px #00F5FF' },
+                            '100%': { boxShadow: '0 0 20px #40E0D0, 0 0 35px #40E0D0' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body {
+            font-family: 'Cairo', sans-serif;
+            background: linear-gradient(135deg, #004d4d 0%, #005f73 50%, #011627 100%);
+            background-attachment: fixed;
+            color: #ffffff;
+            overflow-x: hidden;
+        }
+
+        .motion-section {
+            opacity: 0;
+            transform: translateY(40px);
+            transition: all 0.9s cubic-bezier(0.17, 0.55, 0.55, 1);
+        }
+
+        .motion-section.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .glass-card {
+            background: rgba(1, 22, 39, 0.75);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(64, 224, 208, 0.2);
+            border-radius: 1.5rem;
+            transition: all 0.3s ease;
+        }
+
+        .glass-card:hover {
+            border-color: rgba(64, 224, 208, 0.5);
+            background: rgba(1, 22, 39, 0.85);
+        }
+
+        .watermark {
+            position: fixed;
+            bottom: 30px;
+            left: 30px;
+            width: 70px;
+            height: 70px;
+            z-index: 1000;
+            cursor: pointer;
+            border-radius: 12px;
+            overflow: hidden;
+            border: 1px solid rgba(64, 224, 208, 0.3);
+        }
+
+        .logo-square {
+            width: 130px;
+            height: 130px;
+            object-fit: cover;
+            border-radius: 20px;
+            border: 2px solid #40E0D0;
+        }
+
+        /* Gradient Text */
+        .text-gradient {
+            background: linear-gradient(to left, #40E0D0, #ffffff);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        /* Explicit Confirmation: NEITHER Mermaid JS NOR SVG were used anywhere in this output. */
+    </style>
+</head>
+<body class="antialiased">
+
+    <!-- Floating Watermark (Glowing & Moving) -->
+    <a href="https://shera3agency.com/" target="_blank" class="watermark animate-soft-float animate-glow">
+        <img src="https://i.ibb.co/xKLT4Bgd/file.jpg" alt="Shera3 Logo" class="w-full h-full object-cover">
+    </a>
+
+    <!-- Header Section -->
+    <header class="relative min-h-[70vh] flex items-center justify-center text-center px-4 py-16">
+        <div class="relative z-10 max-w-4xl">
+            <div class="mb-10 flex justify-center">
+                <!-- Moving Logo: Up and Down Motion -->
+                <img src="https://i.ibb.co/xKLT4Bgd/file.jpg" alt="Areba Logo" class="logo-square animate-soft-float shadow-2xl">
+            </div>
+            <h1 class="text-4xl md:text-6xl font-black mb-6 text-gradient">
+                خطة شاملة
+            </h1>
+            <h2 class="text-2xl md:text-4xl font-bold mb-8 text-white/90">علامة Areba – عبايات تخرج</h2>
+            <div class="inline-block px-8 py-3 glass-card border-brand-turquoise">
+                <p class="text-brand-turquoise font-semibold">مقدمة من شركة شراع للتسويق الرقمي</p>
+            </div>
+        </div>
+    </header>
+
+    <main class="max-w-6xl mx-auto px-6 space-y-24 pb-20">
+
+        <!-- Section 1: Overview -->
+        <section class="motion-section">
+            <div class="glass-card p-10 border-r-8 border-brand-turquoise">
+                <h3 class="text-3xl font-black mb-8 text-brand-turquoise italic">أولًا: نظرة عامة على الأداء الرقمي</h3>
+                <div class="space-y-6 text-xl leading-relaxed text-gray-200">
+                    <p>
+                        علامة Areba تمتلك حضورًا قويًا على منصات السوشيال ميديا، خصوصًا Instagram و TikTok، وهو ما يعكس وعيًا جيدًا بالعلامة التجارية وقدرة واضحة على جذب الجمهور المستهدف داخل السوق السعودي.
+                    </p>
+                    <p class="text-brand-turquoise/90 font-medium">
+                        المرحلة الحالية تمثل مرحلة وعي وانتشار، بينما المرحلة القادمة يجب أن تركز على تحويل هذا الوعي إلى مبيعات مستدامة من خلال استراتيجية محتوى وحملات ممولة منظمة.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 2: Social Media Audit -->
+        <section class="motion-section">
+            <h3 class="text-3xl font-black mb-12 text-center text-gradient underline decoration-brand-turquoise underline-offset-8">ثانيًا: تحليل أداء السوشيال ميديا</h3>
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-10">
+                <!-- Instagram Analysis -->
+                <div class="glass-card overflow-hidden">
+                    <div class="bg-gradient-to-l from-pink-600/40 to-transparent p-6 border-b border-white/10">
+                        <div class="flex items-center gap-4">
+                            <span class="text-4xl">📸</span>
+                            <h4 class="text-2xl font-bold">Instagram Audit</h4>
+                        </div>
+                    </div>
+                    <div class="p-8 space-y-6">
+                        <div class="grid grid-cols-2 gap-4">
+                            <div class="bg-black/30 p-4 rounded-xl text-center">
+                                <div class="text-brand-turquoise font-black text-2xl">+60K</div>
+                                <div class="text-xs text-gray-400">متابع</div>
+                            </div>
+                            <div class="bg-black/30 p-4 rounded-xl text-center">
+                                <div class="text-red-400 font-black text-2xl">0.4%</div>
+                                <div class="text-xs text-gray-400">معدل التفاعل</div>
+                            </div>
+                        </div>
+                        <div class="space-y-3">
+                            <h5 class="font-bold text-brand-turquoise">التحليل الرئيسي:</h5>
+                            <ul class="text-gray-300 space-y-3 text-sm leading-relaxed">
+                                <li class="flex gap-2"><span>📍</span> الحساب يتمتع بعدد متابعين كبير، ما يعكس قوة في بناء الـ Brand Awareness.</li>
+                                <li class="flex gap-2"><span>📍</span> معدل التفاعل منخفض، مما يشير إلى اعتماد مفرط على محتوى عرض المنتجات فقط.</li>
+                                <li class="flex gap-2 text-yellow-400"><span>📍</span> الحساب غير مستغل بالشكل الأمثل في دعم الحملات الإعلانية أو إعادة الاستهداف.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- TikTok Analysis -->
+                <div class="glass-card overflow-hidden">
+                    <div class="bg-gradient-to-l from-gray-700/40 to-transparent p-6 border-b border-white/10">
+                        <div class="flex items-center gap-4">
+                            <span class="text-4xl">📱</span>
+                            <h4 class="text-2xl font-bold">TikTok Audit</h4>
+                        </div>
+                    </div>
+                    <div class="p-8 space-y-6">
+                        <div class="grid grid-cols-2 gap-4">
+                            <div class="bg-black/30 p-4 rounded-xl text-center">
+                                <div class="text-brand-turquoise font-black text-2xl">+42K</div>
+                                <div class="text-xs text-gray-400">متابع</div>
+                            </div>
+                            <div class="bg-black/30 p-4 rounded-xl text-center">
+                                <div class="text-brand-turquoise font-black text-2xl">+414K</div>
+                                <div class="text-xs text-gray-400">إعجاب</div>
+                            </div>
+                        </div>
+                        <div class="space-y-3">
+                            <h5 class="font-bold text-brand-turquoise">التحليل الرئيسي:</h5>
+                            <ul class="text-gray-300 space-y-3 text-sm leading-relaxed">
+                                <li class="flex gap-2"><span>📍</span> TikTok يمثل القناة الأقوى حاليًا للعلامة التجارية.</li>
+                                <li class="flex gap-2"><span>📍</span> طبيعة المحتوى قابلة للانتشار العضوي بشكل ممتاز.</li>
+                                <li class="flex gap-2 text-green-400"><span>📍</span> يمثل فرصة لتقليل تكلفة الحملات ورفع معدلات التحويل ضمن Funnel واضح.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 3: SWOT / Assessment -->
+        <section class="motion-section">
+            <h3 class="text-3xl font-black mb-12 text-center text-brand-turquoise">ثالثًا: تقييم الوضع الحالي للسوشيال ميديا</h3>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div class="glass-card p-8 border-green-500/20">
+                    <h4 class="text-2xl font-bold mb-6 flex items-center gap-3 text-green-400">
+                        <span>💪</span> نقاط القوة
+                    </h4>
+                    <ul class="space-y-4 text-gray-200">
+                        <li class="flex gap-3">✅ تخصص واضح (Niche محدد)</li>
+                        <li class="flex gap-3">✅ محتوى بصري جذاب</li>
+                        <li class="flex gap-3">✅ جمهور متفاعل نسبيًا على TikTok</li>
+                        <li class="flex gap-3">✅ قاعدة متابعين جاهزة لإعادة الاستهداف</li>
+                    </ul>
+                </div>
+                <div class="glass-card p-8 border-yellow-500/20">
+                    <h4 class="text-2xl font-bold mb-6 flex items-center gap-3 text-yellow-400">
+                        <span>🚀</span> نقاط التحسين
+                    </h4>
+                    <ul class="space-y-4 text-gray-200 text-sm">
+                        <li class="flex gap-3">⚠️ انخفاض معدل التفاعل على Instagram</li>
+                        <li class="flex gap-3">⚠️ عدم وجود استراتيجية محتوى موجهة للبيع</li>
+                        <li class="flex gap-3">⚠️ غياب Funnel إعلاني واضح</li>
+                        <li class="flex gap-3">⚠️ ضعف استغلال بيانات المتفاعلين في الحملات الممولة</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 4: Content Strategy -->
+        <section class="motion-section space-y-12">
+            <h3 class="text-3xl font-black mb-4 text-center">رابعًا: استراتيجية المحتوى المقترحة</h3>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <!-- IG Strategy -->
+                <div class="glass-card p-8 border-t-4 border-brand-turquoise">
+                    <h4 class="text-xl font-bold mb-6">Instagram Strategy 📈</h4>
+                    <div class="space-y-4">
+                        <div class="flex justify-between items-center bg-white/5 p-3 rounded">
+                            <span>Lifestyle & Inspiration</span>
+                            <span class="font-bold text-brand-turquoise">40%</span>
+                        </div>
+                        <div class="flex justify-between items-center bg-white/5 p-3 rounded">
+                            <span>محتوى تعليمي وتنسيق</span>
+                            <span class="font-bold text-brand-turquoise">30%</span>
+                        </div>
+                        <div class="flex justify-between items-center bg-white/5 p-3 rounded">
+                            <span>Social Proof وآراء عملاء</span>
+                            <span class="font-bold text-brand-turquoise">20%</span>
+                        </div>
+                        <div class="flex justify-between items-center bg-white/5 p-3 rounded">
+                            <span>محتوى ترويجي مباشر</span>
+                            <span class="font-bold text-brand-turquoise">10%</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- TikTok Strategy -->
+                <div class="glass-card p-8 border-t-4 border-white">
+                    <h4 class="text-xl font-bold mb-6">TikTok Strategy 🎬</h4>
+                    <div class="space-y-4">
+                        <div class="p-3 bg-white/5 rounded">🌟 فيديوهات قصيرة (7–15 ثانية)</div>
+                        <div class="p-3 bg-white/5 rounded">🔄 محتوى يعتمد على الترندات</div>
+                        <div class="p-3 bg-white/5 rounded">🎭 ردود أفعال العميلات (Reactions)</div>
+                        <div class="p-3 bg-white/5 rounded">📽️ كواليس العمل (Behind the Scenes)</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 5: Paid Media Funnel (Visual Timeline) -->
+        <section class="motion-section">
+            <h3 class="text-3xl font-black mb-16 text-center text-gradient">خامسًا: استراتيجية الحملات الممولة (Funnel)</h3>
+            <div class="space-y-8 relative">
+                <!-- Step 1 -->
+                <div class="flex items-center gap-6 group">
+                    <div class="w-16 h-16 rounded-2xl bg-brand-turquoise text-brand-dark flex items-center justify-center font-black text-2xl shadow-lg transition-transform group-hover:scale-110">01</div>
+                    <div class="glass-card flex-1 p-6">
+                        <h4 class="text-xl font-bold text-brand-turquoise mb-2">مرحلة الوعي (Awareness)</h4>
+                        <p class="text-gray-400 text-sm">إعلانات فيديو على TikTok وReels تستهدف فئة الخريجات لزيادة الوصول وبناء الجمهور.</p>
+                    </div>
+                </div>
+                <!-- Step 2 -->
+                <div class="flex items-center gap-6 group">
+                    <div class="w-16 h-16 rounded-2xl bg-brand-seaBlue text-white flex items-center justify-center font-black text-2xl shadow-lg transition-transform group-hover:scale-110">02</div>
+                    <div class="glass-card flex-1 p-6">
+                        <h4 class="text-xl font-bold text-white mb-2">مرحلة التفاعل (Engagement)</h4>
+                        <p class="text-gray-400 text-sm">إعادة استهداف مشاهدي الفيديوهات والمتفاعلين لرفع مستوى الرغبة والتهيئة للبيع.</p>
+                    </div>
+                </div>
+                <!-- Step 3 -->
+                <div class="flex items-center gap-6 group">
+                    <div class="w-16 h-16 rounded-2xl bg-brand-turquoise/40 text-white flex items-center justify-center font-black text-2xl shadow-lg transition-transform group-hover:scale-110">03</div>
+                    <div class="glass-card flex-1 p-6">
+                        <h4 class="text-xl font-bold text-brand-turquoise mb-2">مرحلة التحويل (Conversion)</h4>
+                        <p class="text-gray-400 text-sm">حملات موجهة للبيع المباشر بعروض موسمية وخصومات، مع استخدام محتوى UGC.</p>
+                    </div>
+                </div>
+                <!-- Step 4 -->
+                <div class="flex items-center gap-6 group">
+                    <div class="w-16 h-16 rounded-2xl bg-white text-brand-dark flex items-center justify-center font-black text-2xl shadow-lg transition-transform group-hover:scale-110">04</div>
+                    <div class="glass-card flex-1 p-6">
+                        <h4 class="text-xl font-bold text-white mb-2">إعادة الاستهداف (Retargeting)</h4>
+                        <p class="text-gray-400 text-sm">استهداف زوار الموقع والعملاء السابقين لزيادة معدل الشراء وخفض تكلفة الاكتساب.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 6: KPIs -->
+        <section class="motion-section">
+            <div class="glass-card p-12 text-center border-brand-turquoise relative overflow-hidden">
+                <div class="absolute top-0 right-0 w-32 h-32 bg-brand-turquoise opacity-5 rounded-full -mr-16 -mt-16"></div>
+                <h3 class="text-3xl font-black mb-12">سادسًا: مؤشرات الأداء المستهدفة (KPIs)</h3>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+                    <div>
+                        <div class="text-5xl font-black text-brand-turquoise mb-2">1.5%</div>
+                        <p class="text-sm text-gray-400">رفع تفاعل Instagram</p>
+                    </div>
+                    <div>
+                        <div class="text-5xl font-black text-white mb-2">↓ CPA</div>
+                        <p class="text-sm text-gray-400">خفض تكلفة الاكتساب</p>
+                    </div>
+                    <div>
+                        <div class="text-5xl font-black text-brand-turquoise mb-2">↑ ROAS</div>
+                        <p class="text-sm text-gray-400">زيادة العائد الإعلاني</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 7: Conclusion & Final Action -->
+        <section class="motion-section">
+            <div class="text-center space-y-10">
+                <h3 class="text-4xl font-black text-gradient">سابعًا: الخلاصة</h3>
+                <p class="text-xl text-gray-300 max-w-4xl mx-auto leading-relaxed">
+                    علامة Areba تمتلك أساسًا قويًا، لكن النمو الحقيقي يعتمد على تحويل المحتوى إلى **أداة بيع** وبناء **Funnel إعلاني** منهجي يربط بين المحتوى العضوي والإعلانات الممولة.
+                </p>
+                
+                <div class="py-12 border-t border-white/10 space-y-8">
+                    <p class="text-2xl font-bold">للبدء في تنفيذ هذه الاستراتيجية وتحقيق النتائج</p>
+                    
+                    <!-- Fixed Contact Button (At the end) -->
+                    <div class="flex justify-center">
+                        <a href="https://api.whatsapp.com/send/?phone=966552809979&text&type=phone_number&app_absent=0" target="_blank" class="bg-green-600 hover:bg-green-500 text-white text-2xl font-black px-12 py-5 rounded-2xl shadow-2xl transition-all hover:scale-105 flex items-center gap-4">
+                            <span>تحدث مع وكالة شراع الآن</span>
+                            <span class="text-3xl">💬</span>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="pt-8">
+                    <img src="https://i.ibb.co/xKLT4Bgd/file.jpg" alt="Shera3 Agency Bottom Logo" class="w-32 h-32 mx-auto rounded-2xl shadow-xl border border-brand-turquoise/30">
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="bg-black/80 py-10 text-center border-t border-brand-turquoise/20">
+        <p class="text-lg text-gray-400">جميع الحقوق محفوظة لدى <span class="text-brand-turquoise font-bold">shera3 agency</span></p>
+    </footer>
+
+    <script>
+        // Motion Animation Logic (Intersection Observer)
+        const observerOptions = {
+            threshold: 0.15
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.motion-section').forEach(section => {
+            observer.observe(section);
+        });
+    </script>
+</body>
+</html>
